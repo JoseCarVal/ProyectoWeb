@@ -1,0 +1,59 @@
+.formulario-estilizado {
+  background-color: var(--color-blanco);
+  padding: 2rem;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: 1.5rem auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.grupo-campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.2rem;
+}
+
+.grupo-campo label {
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.grupo-campo input,
+.grupo-campo select,
+.grupo-campo textarea {
+  padding: 0.7rem;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.grupo-campo input:focus,
+.grupo-campo select:focus,
+.grupo-campo textarea:focus {
+  outline: none;
+  border-color: var(--color-primario);
+}
+
+.mensaje-error {
+  color: #c0392b;
+  font-size: 0.85rem;
+  margin-top: 0.3rem;
+  min-height: 1rem;
+}
+
+.btn-enviar {
+  width: 100%;
+  padding: 0.9rem;
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-enviar:hover {
+  background-color: #1e4238;
+}

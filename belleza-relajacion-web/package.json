@@ -1,0 +1,12 @@
+{
+  "name": "belleza-y-relajacion",
+  "version": "1.0.0",
+  "description": "Miniproyecto Fullstack JS - Belleza, Spa y Relajación",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

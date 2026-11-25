@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belleza y Relajación | Reservas</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/formularios.css">
+</head>
+<body>
+
+  <header class="encabezado-principal">
+    <div class="logo">
+      <h1>[Título Principal: Nombre del Centro de Belleza y Relajación]</h1>
+    </div>
+    <button id="btn-menu" aria-label="Abrir menú">☰</button>
+    <nav id="navegacion-principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="catalogo.html">Catálogo y Equipos</a></li>
+        <li><a href="reservas.html">Reservas y Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contenedor-principal">
+    <section class="seccion-formulario">
+      <h2>[Subtítulo: Agenda tu Sesión o Cotiza Equipo de Spa]</h2>
+      <p>[Contenido: Indicaciones para completar los campos obligatorios del formulario]</p>
+
+      <form id="form-reserva" class="formulario-estilizado" novalidate>
+        <div class="grupo-campo">
+          <label for="nombre">[Etiqueta: Nombre Completo]</label>
+          <input type="text" id="nombre" name="nombre" placeholder="[Placeholder: Ingrese su nombre]">
+          <small class="mensaje-error" id="error-nombre"></small>
+        </div>
+
+        <div class="grupo-campo">
+          <label for="correo">[Etiqueta: Correo Electrónico]</label>
+          <input type="email" id="correo" name="correo" placeholder="[Placeholder: ejemplo@correo.com]">
+          <small class="mensaje-error" id="error-correo"></small>
+        </div>
+
+        <div class="grupo-campo">
+          <label for="categoria">[Etiqueta: Área de Interés]</label>
+          <select id="categoria" name="categoria">
+            <option value="">[Opción por defecto: Seleccione una categoría]</option>
+            <option value="afeitado">Afeitado y Depilación</option>
+            <option value="aromaterapia">Aromaterapia</option>
+            <option value="cosmeticos">Cosméticos</option>
+            <option value="piel">Cuidado de la piel</option>
+            <option value="equipo">Equipo de Spa y Salón</option>
+          </select>
+          <small class="mensaje-error" id="error-categoria"></small>
+        </div>
+
+        <div class="grupo-campo">
+          <label for="fecha">[Etiqueta: Fecha Deseada]</label>
+          <input type="date" id="fecha" name="fecha">
+          <small class="mensaje-error" id="error-fecha"></small>
+        </div>
+
+        <div class="grupo-campo">
+          <label for="comentarios">[Etiqueta: Detalles Adicionales]</label>
+          <textarea id="comentarios" name="comentarios" rows="4" placeholder="[Placeholder: Especifique alergias, modelo de equipo o preferencias]"></textarea>
+        </div>
+
+        <button type="submit" class="btn-enviar">[Texto Botón: Confirmar Solicitud]</button>
+        <div id="estado-envio" class="alerta-estado"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <h4>[Subtítulo Pie de Página: Ubicación]</h4>
+    <p>[Contenido: Mapa o dirección del local]</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/validacion.js"></script>
+</body>
+</html>

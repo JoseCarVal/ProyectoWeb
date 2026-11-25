@@ -1,0 +1,7 @@
+[
+  { "id": 1, "categoria": "Afeitado y Depilación", "titulo": "[Título del servicio]", "detalle": "[Descripción breve]" },
+  { "id": 2, "categoria": "Aromaterapia", "titulo": "[Título del servicio]", "detalle": "[Descripción breve]" },
+  { "id": 3, "categoria": "Cosméticos", "titulo": "[Título del producto]", "detalle": "[Descripción breve]" },
+  { "id": 4, "categoria": "Cuidado de la piel", "titulo": "[Título del tratamiento]", "detalle": "[Descripción breve]" },
+  { "id": 5, "categoria": "Equipo de Spa y Salón", "titulo": "[Título del equipo]", "detalle": "[Descripción breve]" }
+]

@@ -1,0 +1,61 @@
+/* Variables globales y reset básico */
+:root {
+  --color-primario: #2c5e50;
+  --color-secundario: #d4a373;
+  --color-fondo: #faf8f5;
+  --color-texto: #2b2b2b;
+  --color-blanco: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Encabezado */
+.encabezado-principal {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  padding: 1rem 2rem;
+}
+
+.encabezado-principal a {
+  color: var(--color-blanco);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Cuerpo */
+.contenedor-principal {
+  flex: 1;
+  width: 90%;
+  max-width: 1200px;
+  margin: 2rem auto;
+}
+
+h2 {
+  color: var(--color-primario);
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--color-secundario);
+  padding-bottom: 0.5rem;
+}
+
+/* Pie de página */
+.pie-pagina {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: auto;
+}

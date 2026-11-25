@@ -1,0 +1,75 @@
+/* Flexbox en Encabezado */
+.encabezado-principal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#navegacion-principal ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+#btn-menu {
+  display: none;
+  background: none;
+  border: 1px solid var(--color-blanco);
+  color: var(--color-blanco);
+  font-size: 1.5rem;
+  padding: 0.2rem 0.6rem;
+  cursor: pointer;
+}
+
+/* Multimedia Responsiva */
+.contenedor-media {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+video, img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* CSS Grid para Categorías */
+.grid-categorias {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.tarjeta-categoria {
+  background-color: var(--color-blanco);
+  padding: 1.2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Media Queries para Diseño Responsivo */
+@media (max-width: 768px) {
+  #btn-menu {
+    display: block;
+  }
+
+  #navegacion-principal {
+    display: none;
+    width: 100%;
+    margin-top: 1rem;
+  }
+
+  #navegacion-principal.activo {
+    display: block;
+  }
+
+  #navegacion-principal ul {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+}
