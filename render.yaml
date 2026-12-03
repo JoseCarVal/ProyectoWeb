@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: belleza-relajacion-web
+    runtime: node
+    rootDir: belleza-relajacion-web
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/catalogo
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_SSL
+        value: "true"
+      - key: DATABASE_SSL_REJECT_UNAUTHORIZED
+        value: "true"
+      - key: SESSION_SECRET
+        generateValue: true

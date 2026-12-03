@@ -15,20 +15,22 @@ document.addEventListener('DOMContentLoaded', () => {
     fetch('/api/catalogo')
       .then((respuesta) => respuesta.json())
       .then((items) => {
-        contenedorDinamico.innerHTML = '';
+        contenedorDinamico.replaceChildren();
         items.forEach((item) => {
           const articulo = document.createElement('article');
           articulo.className = 'tarjeta-categoria animacion-entrada';
-          articulo.innerHTML = `
-            <h3>${item.categoria}</h3>
-            <h4>${item.titulo}</h4>
-            <p>${item.detalle}</p>
-          `;
+          const categoria = document.createElement('h3');
+          categoria.textContent = item.categoria;
+          const titulo = document.createElement('h4');
+          titulo.textContent = item.titulo;
+          const detalle = document.createElement('p');
+          detalle.textContent = item.detalle;
+          articulo.append(categoria, titulo, detalle);
           contenedorDinamico.appendChild(articulo);
         });
       })
       .catch(() => {
-        contenedorDinamico.innerHTML = '<p>[Error al cargar el catálogo desde el servidor]</p>';
+        contenedorDinamico.textContent = 'Error al cargar el catálogo desde el servidor.';
       });
   }
 });

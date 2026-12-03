@@ -1,0 +1,20 @@
+body {
+  display: block;
+}
+
+.admin-contenido {
+  max-width: 1120px;
+}
+
+.admin-contenido .card {
+  border: 0;
+  border-radius: 0.8rem;
+}
+
+.admin-contenido .table {
+  margin-bottom: 0;
+}
+
+.admin-contenido .table th {
+  white-space: nowrap;
+}

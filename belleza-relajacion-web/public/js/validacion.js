@@ -56,13 +56,14 @@ document.addEventListener('DOMContentLoaded', () => {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(datos)
       })
-        .then((res) => res.json())
-        .then((data) => {
-          estadoEnvio.textContent = `[Confirmación del servidor: ${data.mensaje}]`;
+        .then(async (res) => {
+          const data = await res.json();
+          if (!res.ok) throw new Error(data.error || 'No se pudo guardar la reserva');
+          estadoEnvio.textContent = data.mensaje;
           formulario.reset();
         })
-        .catch(() => {
-          estadoEnvio.textContent = '[Error de conexión con el servidor Node.js]';
+        .catch((error) => {
+          estadoEnvio.textContent = error.message || 'Error de conexión con el servidor.';
         });
     }
   });
